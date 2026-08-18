@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  background-color: #fafaf9;
+  color: #37352f;
+}
+
+#root {
+  min-height: 100svh;
+}
